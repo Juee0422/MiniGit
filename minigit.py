@@ -91,7 +91,23 @@ def add_file(filename):
     print(f"File '{filename}' added successfully!")
     print(f"Hash: {file_hash}")
 
+def status():
 
+    print("Checking MiniGit status...")
+
+    index_path = ".minigit/index"
+
+if os.path.exists(index_path):
+    with open(index_path, "r") as index:
+        staged_files = json.load(index)
+else:
+    staged_files = {}
+    
+    files = os.listdir(".")
+
+    for item in files:
+        if item != ".git" and item != ".minigit" and os.path.isfile(item):
+            print(item)
 # 6. COMMAND LINE INTERFACE
 
 def main():
@@ -115,7 +131,9 @@ def main():
         filename = sys.argv[2]
 
         add_file(filename)
+    elif command == "status":
 
+        status()
     else:
 
         print(f"Unknown command: {command}")
@@ -125,3 +143,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+    
+
