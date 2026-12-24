@@ -1,36 +1,48 @@
+
 # MiniGit
 
-A lightweight version control system built from scratch using Python.
+MiniGit is a lightweight version control system built from scratch using Python.
 
-## About
-
-MiniGit is a learning project inspired by Git.
-The goal is to understand how version control systems
-work internally by implementing their core features.
+The goal is to understand how Git works internally by implementing simplified versions of its core features.
 
 ## Features
 
 - [x] Repository initialization
+- [ ] SHA-256 content hashing
 - [ ] File staging
-- [ ] Content hashing
-- [ ] Commit system
+- [ ] Commit creation
 - [ ] Commit history
 - [ ] Branching
-- [ ] Merging
 - [ ] File restoration
 
 ## Technologies
 
 - Python
-- File Systems
+- File System Operations
 - SHA-256
+- JSON
 - Data Structures and Algorithms
 
-## Project Status
+## Getting Started
 
-Currently under development.
+Clone the repository:
 
-## Learning Goal
+```bash
+git clone https://github.com/Juee0422/MiniGit.git
+```
 
-Build a functional version control system without
-using existing Git libraries.
+Navigate into the project:
+
+```bash
+cd MiniGit
+```
+
+Initialize a MiniGit repository:
+
+```bash
+python3 minigit.py init
+```
+
+## Learning Objective
+
+Build a simplified version control system while understanding how version control works internally.
