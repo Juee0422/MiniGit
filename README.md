@@ -267,5 +267,7 @@ The suite covers repository init/reinit, SHA-256 hashing and corruption checks, 
 - Zlib compression and sharded object directories (`objects/ab/cdef...`)
 
 ---
+## License
 
+Released under the [MIT License](LICENSE).
 
