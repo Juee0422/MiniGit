@@ -268,6 +268,4 @@ The suite covers repository init/reinit, SHA-256 hashing and corruption checks, 
 
 ---
 
-## License
 
-Released under the [MIT License](LICENSE).
